@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "Test _ VAK _ Golden Boys/1.0.0": {
+        "runtime": {
+          "Test _ VAK _ Golden Boys.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Test _ VAK _ Golden Boys/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
